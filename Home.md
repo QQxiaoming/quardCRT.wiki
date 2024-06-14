@@ -2,7 +2,7 @@
 
 - 标签页悬浮预览
 
-https://github.com/QQxiaoming/quardCRT/assets/27486515/5ecc8560-94ed-4d6e-90c4-7c18cce0db63
+https://github.com/QQxiaoming/quardCRT/assets/27486515/85935de5-d43c-4c17-9933-ac24d5cbe024
 
 - 浮动窗口支持，可将标签页拖拽至浮动窗口
 
