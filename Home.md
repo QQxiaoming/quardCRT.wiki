@@ -6,7 +6,7 @@ https://github.com/QQxiaoming/quardCRT/assets/27486515/85935de5-d43c-4c17-9933-a
 
 - 浮动窗口支持，可将标签页拖拽至浮动窗口
 
-https://github.com/QQxiaoming/quardCRT/assets/27486515/15a9401a-5302-44c4-a693-e5e3043d8ca6
+https://github.com/QQxiaoming/quardCRT/assets/27486515/bcc6454d-e5c1-4a45-84c5-fcd15d91dbd5
 
 - SSH2会话一键打开SFTP文件传输窗口
 
