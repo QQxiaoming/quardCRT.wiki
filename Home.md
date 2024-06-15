@@ -10,7 +10,7 @@ https://github.com/QQxiaoming/quardCRT/assets/27486515/bcc6454d-e5c1-4a45-84c5-f
 
 - SSH2会话一键打开SFTP文件传输窗口
 
-https://github.com/QQxiaoming/quardCRT/assets/27486515/3097025c-3279-4c5b-b5fe-166607211dd9
+https://github.com/QQxiaoming/quardCRT/assets/27486515/cbc8b080-f005-415a-9dd5-0c2805b758ad
 
 - 本地终端工作目录书签
 
