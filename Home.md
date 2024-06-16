@@ -42,4 +42,4 @@ https://github.com/QQxiaoming/quardCRT/assets/27486515/7491a311-a207-4a92-b308-f
 
 - windows本地终端增强（Tab键选择补全命令等）
 
-https://github.com/QQxiaoming/quardCRT/assets/27486515/f60eed90-5c77-48c9-9c14-71f4a3d993b9
+https://github.com/QQxiaoming/quardCRT/assets/27486515/c54713a2-f4da-4ece-8b63-fb6f5d84076d
